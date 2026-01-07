@@ -1,0 +1,32 @@
+﻿# Arquivos de dados sensíveis
+*.XLSX
+*.xlsx
+*.xls
+data/
+
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Outputs temporários
+*.log
+*.tmp
